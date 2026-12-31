@@ -1,0 +1,34 @@
+:root {
+  --navy: #111522;
+  --sidebar: #1E263B;
+  --card: #303D59;
+  --secondary: #536684;
+  --muted: #98A9C4;
+  --light: #DCE3EF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--navy);
+  color: var(--light);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}

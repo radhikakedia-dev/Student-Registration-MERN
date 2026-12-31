@@ -1,0 +1,85 @@
+
+.update-student-container {
+  width: 100%;
+}
+
+.edit-student-form {
+  width: 100%;
+  max-width: 650px;
+  margin: 22px auto;
+  padding: 24px;
+  background: var(--card);
+  border: 1px solid var(--secondary);
+  border-radius: 12px;
+}
+
+.edit-student-form h3 {
+  color: var(--light);
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.edit-student-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.edit-student-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.edit-student-form label {
+  color: var(--light);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.edit-student-form input,
+.edit-student-form textarea {
+  width: 100%;
+  padding: 11px 13px;
+  background: #e2e8f0;
+  color: #172554;
+  border: 1px solid var(--muted);
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 17px;
+}
+
+.edit-student-form input {
+  height: 44px;
+}
+
+.edit-student-form textarea {
+  min-height: 65px;
+  resize: vertical;
+}
+
+.edit-address-field,
+.edit-form-actions {
+  grid-column: 1 / -1;
+}
+
+.edit-form-actions .register-btn {
+  padding: 12px 22px;
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  .edit-student-form {
+    padding: 18px;
+    margin: 18px auto;
+  }
+
+  .edit-student-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .edit-address-field,
+  .edit-form-actions {
+    grid-column: auto;
+  }
+}

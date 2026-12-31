@@ -1,0 +1,37 @@
+
+.header {
+  height: 85px;
+  background: var(--sidebar);
+  padding: 0 35px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--secondary);
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--light);
+  font-size: 25px;
+}
+
+.logo-section h2 {
+  color: var(--light);
+  font-size: 21px;
+}
+
+.logo-section span {
+  color: var(--muted);
+  font-size: 12px;
+}

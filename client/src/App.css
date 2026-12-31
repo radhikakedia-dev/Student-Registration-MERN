@@ -1,0 +1,53 @@
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--navy);
+}
+
+.main-layout {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.main-layout::before {
+  display: none;
+}
+
+.sidebar,
+.main-content {
+  position: relative;
+  z-index: 1;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 50px;
+  background: var(--navy);
+}
+
+.main-content:has(.home-container) {
+  display: flex;
+  padding: 0;
+  background: var(--navy);
+}
+
+@media (max-width: 768px) {
+  .main-layout {
+    flex-direction: column;
+  }
+
+  .main-content {
+    padding: 25px;
+  }
+
+  .main-content:has(.home-container) {
+    padding: 0;
+  }
+}
